@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clients management</title>
+</head>
+
+<body>
+    <nav style="margin-bottom: 20px;">
+        <a href="index.html" style="text-decoration:none;font-weight:bold;color:#007bff;">Back to Dashboard</a>
+    </nav>
+    <h2>Client Management</h2>
+    <div class="form-container">
+        <h3>Add new Client</h3>
+        <form id="clientform" onsubmit="addNewClient(event)">
+            <input type="text" id="clientName" placeholder="clientName" required />
+            <input type="text" id="clientEmail" placeholder="clientEmail" required />
+            <input type="text" id="clientCompany" placeholder="companyName" />
+            <textarea id="clientNotes" placeholder="Additional Notes" rows="3"></textarea>
+            <button type="submit">Save client</button>
+        </form>
+    </div>
+    <div class="table-container">
+        <h3>All clients</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody id="clientTableBody"></tbody>
+        </table>
+    </div>
+    <script type="module" src="clients.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invoice creationa and tracking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h2>Create new Invoice</h2>
+    <form id="invoiceForm">
+        <select id="clientSelect" required>
+            <option value="" disabled selected>Choose a Client</option>
+        </select>
+        <input type="text" id="serviceTitle" placeholder="Service Title" required>
+        <input type="text" id="description" placeholder="Description">
+        <input type="number" id="amount" placeholder="Amount" required>
+        <input type="date" id="date" required>
+        <button type="submit">Add Invoice</button>
+    </form>
+    <h2>Invoice List</h2>
+    <table id="invoiceTable">
+        <thead>
+            <tr>
+                <th>Client Id</th>
+                <th>Service</th>
+                <th>Amount</th>
+                <th>Status</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody id="invoiceBody"></tbody>
+    </table>
+    <h3>Total Amount: $<span id="totalAmount"></span></h3>
+    <script type="module" src="invoices.js"></script>
+</body>
+
+</html>

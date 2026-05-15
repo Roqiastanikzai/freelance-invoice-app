@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard & summary view</title>
+</head>
+
+<body>
+    <nav>
+        <a href="clients.html">Manage Clients</a> |
+        <a href="invoices.html">Manage Invoices</a>
+    </nav>
+    <h2>Metric Overwiew</h2>
+    <div class="dashboard-container">
+        <div class="metric-item">Total Clients<span id="total-clients" class="metric-value">0</span></div>
+        <div class="metric-item">Total invoices<span id="total-invoices" class="metric-value">0</span></div>
+        <div class="metric-item">Total Revenue<span id="total-revenue" class="metric-value">$0.00</span></div>
+        <div class="metric-item">Paid Invoices<span id="paid-count" class="metric-value">0</span></div>
+        <div class="metric-item">unpaid Invoices<span id="unpaid-count" class="metric-value">0</span></div>
+
+    </div>
+    <div id="quote-box" class="dashboard-container">
+        <p id="quote-text">Loading daily motivation...</p>
+        <small id="quote-author"></small>
+    </div>
+    <script type="module" src="main.js"></script>
+
+</body>
+
+</html>
